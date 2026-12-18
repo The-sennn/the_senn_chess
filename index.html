@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#101114">
+
+    <title>THE_SENN CHESS</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">♔</span>
+                <div>
+                    <h1>THE_SENN CHESS</h1>
+                    <p>STRATEJİ • ZEKA • BAŞARI</p>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-layout">
+
+            <section class="game-area">
+
+                <div class="player-info">
+                    <div class="player-avatar">♚</div>
+                    <div>
+                        <strong id="black-player">Siyah</strong>
+                        <span id="black-description">Rakip oyuncu</span>
+                    </div>
+                    <span class="turn-indicator" id="black-turn"></span>
+                </div>
+
+                <div class="board-container">
+                    <div id="board" class="board"></div>
+                </div>
+
+                <div class="player-info bottom-player">
+                    <div class="player-avatar">♔</div>
+                    <div>
+                        <strong id="white-player">Beyaz</strong>
+                        <span id="white-description">Sen</span>
+                    </div>
+                    <span class="turn-indicator" id="white-turn"></span>
+                </div>
+
+                <div id="game-status" class="game-status">
+                    Oyun başlatılmaya hazır.
+                </div>
+
+                <div id="promotion-picker" class="promotion-picker hidden">
+                    <span>Piyonunu hangi taşa dönüştürmek istersin?</span>
+                    <div id="promotion-options"></div>
+                </div>
+
+            </section>
+
+            <aside class="sidebar" id="sidebar">
+
+                <div class="panel game-controls">
+                    <h2>Oyun Kontrolleri</h2>
+
+                    <button id="restart-btn" class="main-button">
+                        ↻ Yeni Oyun
+                    </button>
+
+                    <button id="undo-btn" class="secondary-button">
+                        ↶ Hamle Geri Al
+                    </button>
+                </div>
+
+                <div class="panel" id="local-mode">
+                    <h2>Oyun Modu</h2>
+
+                    <button class="mode-button active"
+                            data-mode="local">
+                        ♟ İki Kişilik
+                    </button>
+
+                    <button class="mode-button"
+                            data-mode="computer">
+                        🤖 Bilgisayara Karşı
+                    </button>
+                </div>
+
+                <div class="panel" id="computer-mode">
+                    <h2>Bilgisayar Rengi</h2>
+
+                    <select id="computer-color">
+                        <option value="b">Bilgisayar Siyah</option>
+                        <option value="w">Bilgisayar Beyaz</option>
+                    </select>
+                </div>
+
+                <div class="panel" id="difficulty">
+                    <h2>Bot Seviyesi</h2>
+
+                    <select id="difficulty-select">
+                        <option value="easy">Kolay</option>
+                        <option value="medium" selected>Orta</option>
+                        <option value="hard">Zor</option>
+                    </select>
+                </div>
+
+                <div class="panel move-panel" id="move-history">
+                    <h2>Hamle Geçmişi</h2>
+                    <div id="history-list">
+                        Henüz hamle yapılmadı.
+                    </div>
+                </div>
+
+                <div class="signature">The_senn</div>
+
+            </aside>
+
+        </main>
+
+        <footer>
+            THE_SENN CHESS © 2026
+        </footer>
+
+    </div>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
